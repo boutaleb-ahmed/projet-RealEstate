@@ -1,3 +1,5 @@
+// d'aboard on doit excute le backend avec ce commande dan terminal node server.js
+
 R+5 Commercial Building For Sale in Cheraga
 
 For Sale: a semi-finished commercial or administrative building located in the industrial zone of Cheraga (just down the road from Garden City Mall) and visible from the highway.
