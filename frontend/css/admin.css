@@ -1,0 +1,297 @@
+/* ================================
+   admin.css — Pages admin/login
+   ================================ */
+
+/* Header toujours coloré (même que property.css) */
+.header {
+    background-color: #0d3166;
+}
+
+/* ── Page wrapper ── */
+.page-main {
+    min-height: 100vh;
+    background: #f2f5fa;
+    padding-block-start: 90px;
+    padding-block-end: 60px;
+}
+
+/* ── Breadcrumb ── */
+.breadcrumb-bar {
+    background: #fff;
+    border-bottom: 1px solid #dadfe5;
+    padding-block: 14px;
+    margin-block-end: 32px;
+}
+.breadcrumb-bar .container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.breadcrumb-link {
+    color: #2179ff;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.breadcrumb-link:hover { color: #0d3166; }
+.breadcrumb-sep { color: #c2c6cc; font-size: 1.2rem; }
+.breadcrumb-current { color: #797c80; }
+
+/* ── Card bloc ── */
+.page-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 28px;
+    box-shadow: 0 2px 12px #0000000d;
+    margin-block-end: 24px;
+}
+.page-card-title {
+    color: #0d3166;
+    margin-block-end: 24px;
+    padding-block-end: 16px;
+    border-bottom: 1px solid #dadfe5;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.page-card-title .fa-solid { color: #2179ff; }
+
+/* ── Formulaire ── */
+.form-grid {
+    display: grid;
+    gap: 20px;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.form-group {
+    display: grid;
+    gap: 6px;
+}
+.form-group label {
+    color: #303133;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+.form-group label .fa-solid {
+    color: #2179ff;
+    margin-inline-end: 6px;
+}
+.form-input {
+    width: 100%;
+    height: 48px;
+    padding-inline: 16px;
+    border: 1.5px solid #dadfe5;
+    border-radius: 10px;
+    background: #f8faff;
+    color: #0c0c0d;
+    font-size: 1.5rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+.form-input:focus {
+    border-color: #2179ff;
+    background: #fff;
+}
+textarea.form-input {
+    height: auto;
+    padding-block: 12px;
+    resize: vertical;
+    min-height: 110px;
+}
+select.form-input { cursor: pointer; }
+
+/* ── Boutons ── */
+.form-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-block-start: 8px;
+}
+.btn-cancel {
+    height: 46px;
+    padding-inline: 24px;
+    border-radius: 10px;
+    border: 1.5px solid #dadfe5;
+    background: #fff;
+    color: #303133;
+    font-size: 1.4rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+.btn-cancel:hover { background: #f2f5fa; }
+
+.btn-save {
+    height: 46px;
+    padding-inline: 28px;
+    border-radius: 10px;
+    border: none;
+    background: #2179ff;
+    color: #fff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+.btn-save:hover { background: #1b61cc; }
+
+/* ── Table admin ── */
+.prop-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.4rem;
+}
+.prop-table thead tr {
+    background: #f2f5fa;
+}
+.prop-table th {
+    padding: 12px 16px;
+    text-align: left;
+    color: #0d3166;
+    font-weight: 600;
+    border-bottom: 2px solid #dadfe5;
+}
+.prop-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #f0f3f8;
+    color: #303133;
+    vertical-align: middle;
+}
+.prop-table tr:last-child td { border-bottom: none; }
+.prop-table tr:hover td { background: #f8faff; }
+
+.td-img {
+    width: 60px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+.td-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    background: #e8efff;
+    color: #2179ff;
+}
+
+/* Action buttons in table */
+.td-actions { display: flex; gap: 8px; }
+.btn-edit, .btn-delete {
+    height: 34px;
+    padding-inline: 14px;
+    border-radius: 8px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    transition: background 0.2s;
+}
+.btn-edit { background: #e8efff; color: #2179ff; }
+.btn-edit:hover { background: #2179ff; color: #fff; }
+.btn-delete { background: #fdecea; color: #e03131; }
+.btn-delete:hover { background: #e03131; color: #fff; }
+
+/* ── Login page spécifique ── */
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 90px);
+    padding-block: 40px;
+}
+.login-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 40px 36px;
+    box-shadow: 0 4px 24px #00000014;
+    width: 100%;
+    max-width: 420px;
+}
+.login-logo {
+    text-align: center;
+    margin-block-end: 28px;
+}
+.login-logo .fa-solid {
+    font-size: 3.6rem;
+    color: #2179ff;
+    display: block;
+    margin-block-end: 8px;
+}
+.login-title {
+    text-align: center;
+    color: #0d3166;
+    margin-block-end: 6px;
+}
+.login-subtitle {
+    text-align: center;
+    color: #797c80;
+    margin-block-end: 28px;
+}
+.login-form { display: grid; gap: 18px; }
+.login-btn {
+    width: 100%;
+    height: 50px;
+    background: #2179ff;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background 0.2s;
+    margin-block-start: 4px;
+}
+.login-btn:hover { background: #1b61cc; }
+.login-footer {
+    text-align: center;
+    margin-block-start: 20px;
+    color: #797c80;
+    font-size: 1.4rem;
+}
+.login-footer a { color: #2179ff; }
+
+/* ── Table top bar ── */
+.table-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block-end: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.btn-add {
+    height: 42px;
+    padding-inline: 20px;
+    background: #2179ff;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+.btn-add:hover { background: #1b61cc; }
+
+@media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; }
+    .prop-table { font-size: 1.2rem; }
+    .prop-table th, .prop-table td { padding: 10px; }
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Detail — realEstate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/property.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="index.html" class="logo headline-large">realEstate</a>
+            <nav class="navbar" data-navbar>
+                <ul class="navbar-list">
+                    <li><a href="index.html" class="navbar-link label-medium">Home</a></li>
+                    <li><a href="index.html#about" class="navbar-link label-medium">About</a></li>
+                    <li id="nav-admin" style="display: none;"><a href="admin.html" class="navbar-link label-medium">Administration</a></li>
+                </ul>
+
+                <div class="navbar-wrapper" id="nav-auth">
+                    <a href="login.html" class="btn-link label-medium">Login</a>
+                </div>
+            </nav>
+            <button class="nav-toggle icon-btn" data-nav-toggle>
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="property-main">
+
+        <!-- BREADCRUMB -->
+        <div class="breadcrumb-bar">
+            <div class="container">
+                <a href="index.html" class="breadcrumb-link body-medium">
+                    <i class="fa-solid fa-house"></i> Home
+                </a>
+                <span class="breadcrumb-sep"><i class="fa-solid fa-chevron-right"></i></span>
+                <span class="body-medium breadcrumb-current">Property Detail</span>
+            </div>
+        </div>
+
+        <div class="container prop-layout">
+
+            <!-- ══════════════════════════
+                 LEFT COLUMN
+                 ══════════════════════════ -->
+            <div class="prop-left">
+
+                <!-- TITLE & PRICE -->
+                <div class="prop-hero">
+                    <div class="prop-badges">
+                        <span class="badge label-medium" id="prop-listing">Sell</span>
+                    </div>
+                    <h1 class="headline-small prop-title" id="prop-title">Cova Home Realty</h1>
+                    <div class="prop-location body-medium">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span id="prop-address">Cheraga, Alger</span>
+                    </div>
+                    <div class="prop-price title-large" id="prop-price">45 157 000 DZD</div>
+                </div>
+
+                <!-- ABOUT THIS PROPERTY -->
+                <div class="prop-section">
+                    <h2 class="prop-section-title title-medium">
+                        <i class="fa-solid fa-circle-info"></i>
+                        About This Property
+                    </h2>
+                    <p class="body-medium prop-description" id="prop-desc">
+                        A very bright, 120m², two-story apartment with a spacious balcony for sale in a modern building in Cheraga, Algiers. High-quality finishes, secured parking, and a panoramic view of the city. Ideal for a family looking for comfort and proximity to all amenities.
+                    </p>
+                </div>
+
+                <!-- DETAILS -->
+                <div class="prop-section">
+                    <h2 class="prop-section-title title-medium">
+                        <i class="fa-solid fa-list"></i>
+                        Details
+                    </h2>
+                    <ul class="details-list">
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-building"></i> Property Type
+                            </span>
+                            <span class="details-val body-medium" id="detail-type">Apartment</span>
+                        </li>
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-tag"></i> Affaire
+                            </span>
+                            <span class="details-val body-medium" id="detail-listed">Sell</span>
+                        </li>
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-calendar-check"></i> Availability
+                            </span>
+                            <span class="details-val body-medium" id="detail-avail">Available immediately</span>
+                        </li>
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-door-open"></i> Rooms
+                            </span>
+                            <span class="details-val body-medium" id="detail-rooms">5</span>
+                        </li>
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-bath"></i> Bathrooms
+                            </span>
+                            <span class="details-val body-medium" id="detail-bath">2</span>
+                        </li>
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-ruler-combined"></i> Total Area
+                            </span>
+                            <span class="details-val body-medium" id="detail-area">400 m²</span>
+                        </li>
+                        <li class="details-item">
+                            <span class="details-key body-medium">
+                                <i class="fa-solid fa-phone"></i> Contact
+                            </span>
+                            <span class="details-val body-medium" id="detail-contact">+213 555 123 456</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- PROXIMITY -->
+                <div class="prop-section">
+                    <h2 class="prop-section-title title-medium">
+                        <i class="fa-solid fa-location-pin"></i>
+                        Proximity
+                    </h2>
+                    <ul class="proximity-list">
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-green">
+                                <i class="fa-solid fa-place-of-worship"></i>
+                            </div>
+                            <span class="body-medium" id="prox-mosque">1.4 km from a <strong>Mosque</strong></span>
+                        </li>
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-green">
+                                <i class="fa-solid fa-school"></i>
+                            </div>
+                            <span class="body-medium" id="prox-primary">450 m from a <strong>Primary School</strong></span>
+                        </li>
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-green">
+                                <i class="fa-solid fa-school-flag"></i>
+                            </div>
+                            <span class="body-medium" id="prox-secondary">900 m from a <strong>Secondary School</strong></span>
+                        </li>
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-green">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <span class="body-medium" id="prox-high">1.2 km from a <strong>High School</strong></span>
+                        </li>
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-green">
+                                <i class="fa-solid fa-baby"></i>
+                            </div>
+                            <span class="body-medium" id="prox-nursery">110 m from a <strong>Nursery</strong></span>
+                        </li>
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-red">
+                                <i class="fa-solid fa-bus"></i>
+                            </div>
+                            <span class="body-medium" id="prox-bus">600 m from a <strong>Bus Stop</strong></span>
+                        </li>
+
+                        <li class="proximity-item">
+                            <div class="prox-icon prox-red">
+                                <i class="fa-solid fa-train-subway"></i>
+                            </div>
+                            <span class="body-medium" id="prox-metro">15 km to the nearest <strong>Metro Station</strong></span>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div><!-- /prop-left -->
+
+            <!-- ══════════════════════════
+                 RIGHT COLUMN — GALLERY
+                 ══════════════════════════ -->
+            <div class="prop-right">
+                <div class="prop-section gallery-section">
+                    <h2 class="prop-section-title title-medium">
+                        <i class="fa-solid fa-images"></i>
+                        Gallery
+                    </h2>
+
+                    <!-- Main image -->
+                    <div class="gallery-main">
+                        <img id="gallery-main-img"
+                             src="../images/1.0.jpg"
+                             alt="Main property photo"
+                             class="gallery-main-img">
+                    </div>
+
+                    <!-- 4 Thumbnails -->
+                    <div class="gallery-thumbs">
+                        <button class="thumb-btn active" onclick="switchPhoto(this, '../images/1.1.jpg')">
+                            <img src="../images/1.1.jpg" alt="Photo 1">
+                        </button>
+                        <button class="thumb-btn" onclick="switchPhoto(this, '../images/1.2.jpg')">
+                            <img src="../images/1.2.jpg" alt="Photo 2">
+                        </button>
+                        <button class="thumb-btn" onclick="switchPhoto(this, '../images/1.3.jpg')">
+                            <img src="../images/1.3.jpg" alt="Photo 3">
+                        </button>
+                        <button class="thumb-btn" onclick="switchPhoto(this, '../images/1.4.jpg')">
+                            <img src="../images/1.4.jpg" alt="Photo 4">
+                        </button>
+                    </div>
+
+                    <!-- Nav arrows -->
+                    <div class="gallery-nav">
+                        <button class="gallery-arrow" id="prev-btn" onclick="prevPhoto()">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="gallery-arrow" id="next-btn" onclick="nextPhoto()">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div><!-- /prop-right -->
+
+        </div><!-- /prop-layout -->
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="copyright body-medium">Copyright 2024 realEstate</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/property.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+</body>
+</html>

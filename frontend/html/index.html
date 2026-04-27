@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Document</title>
+    <script src="../js/script.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+</head>
+<body>
+    <header class="header "data-header>  
+        <div class="container">
+        <!-- <img src="favicon.svg" alt="" width="50px"> -->
+            <a href="#" class="logo headline-large">realEstate</a>
+            <nav class="navbar "data-navbar>
+                <ul class="navbar-list">
+                    <li><a href="index.html" class="navbar-link label-medium active">Home</a></li>
+                    <li><a href="index.html#about" class="navbar-link label-medium">About</a></li>
+                    <li id="nav-admin" style="display: none;"><a href="admin.html" class="navbar-link label-medium">Administration</a></li>
+                </ul>
+
+                <div class="navbar-wrapper" id="nav-auth">
+                    <a href="login.html" class="btn-link label-medium">Login</a>
+                </div>
+
+            </nav>
+
+            <button class="nav-toggle icon-btn" data-nav-toggle>
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>  
+            </button>
+        </div>
+    </header>
+
+    <main>
+      <article>
+
+        <!-- //SEARCH -->
+        <section class="hero">
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <h1 class="headline-large hero-title">Find a place where you can be yourself</h1>
+
+                    <p class="body-large hero-text">
+                        If you're  looking for a place where you can be yourself, don't give up. keep searching untill you find a place that feel like home
+                    </p>
+
+                    <form action="./" class="search-bar">
+
+                        <label class="search-item">
+
+                            <span class="label-medium label">want to</span>
+                            <select name="want-to" class="search-item-field body-medieum">
+                                <option value="any" selected>Any</option>
+                                <option value="buy">Buy</option>
+                                <option value="sell">Sell</option>
+                                <option value="rent">Rent</option>
+                            </select>
+
+                            <span><i class="fas fa-user-tie fa-solid" aria-hidden="true"></i></span>
+                        </label>
+
+                        <label class="search-item">
+
+                            <span class="label-medium label">Property type</span>
+                            <select name="property-type" class="search-item-field body-medieum">
+                                <option value="any" selected>Any</option>
+                                <option value="house">House</option>
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                            </select>
+
+                            <span><i class="fas fa-building fa-solid" aria-hidden="true"></i></span>
+                        </label>
+
+                        <label class="search-item">
+
+                            <span class="label-medium label">Location</span>
+
+                            <input type="text" name="location" placeholder="Street, City, zip..." class="search-item-field body-medium">
+
+                            <span><i class="fas fa-map-marker-alt fa-solid" aria-hidden="true"></i></span>
+                        </label>
+
+                        <button type="submit" class="search-btn">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                            <span class="medium-label">Search</span>
+                        </button>
+                    </form>
+
+                </div>
+                
+                <img src="../images/hero-banner.png" width="816" height="659" alt="" class="hero-banner">
+
+            </div> 
+        
+        </section>
+
+        <!-- CARD -->
+        <section class="section proprety">
+
+            <div class="container">
+
+                <div class="title-wrapper">
+                    <div>
+                    <h2 class="section-title headline-small">Best home in your city</h2>
+
+                    <p class="section-text body-large">
+                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde blanditiis non ut, delectus facere commodi saepe sed facilis molestias. Reprehenderit.
+                    </p>
+                </div>
+
+                <a href="#" class="btn btn-outline">
+                    <span class="label-medium">Explore more</span>  
+                      <i class="fas fa-arrow-right"></i>
+                </a>
+                </div>
+
+                <div class="property-list-wrapper" style="position: relative;">
+                    <button class="slider-btn prev-btn" id="slide-left" aria-label="Slide Left"><i class="fas fa-chevron-left"></i></button>
+                    
+                    <div class="property-list" id="home-property-list">
+                        <!-- Properties will be injected here by script.js -->
+                    </div>
+
+                    <button class="slider-btn next-btn" id="slide-right" aria-label="Slide Right"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+            </div>
+
+        </section>
+    
+        <!-- //FEATURE -->
+
+        <section class="section feature" id="about">
+            <div class="container">
+
+                <figure class="feature-banner">
+                    <img src="../images/about-banner-5.jpg" width="850px" height="570px" alt="">
+                </figure>
+
+                <div class="feature-content">
+                    <h2 class="headline-medium" id="feature-label">
+                        We Specialize In Quality Home Removations
+                    </h2>
+
+                    <p class="body-large feature-text">
+                        Looking to removate your home to reflet your style personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you'll love.From design to excution 
+                    </p>
+                    <ul class="feature-list">
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Smart Home</div>
+                        </li>
+                        
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Beautiful Scence Around</div>
+                        </li>
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Exceptional LifeStyle</div>
+                        </li>
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Complete 24/7</div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+
+                <section class="section feature feature-2">
+            <div class="container">
+
+                <figure class="feature-banner">
+                    <img src="../images/about-banner-4.jpg" width="850px" height="570px" alt="">
+                </figure>
+
+                <div class="feature-content">
+                    <h2 class="headline-medium" id="feature-label-2">
+                        We Are EXperts In Historic Home Removations
+                    </h2>
+
+                    <p class="body-large feature-text">
+                        Looking to removate your home to reflet your style personality? Look no further than our team of experts who specialize in quality home renovations to transform your space into a dream home you'll love.From design to excution 
+                    </p>
+                    <ul class="feature-list">
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Smart Home</div>
+                        </li>
+                        
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Beautiful Scence Around</div>
+                        </li>
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Exceptional LifeStyle</div>
+                        </li>
+
+                        <li class="feature-item">
+                            <i class="fas fa-circle-check"></i>
+                            <div class="body-medium">Complete 24/7</div>
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+            
+        </section>
+
+
+        <!-- STATS -->
+        <section class="section stats" id="stats">
+            <div class="container">
+
+                <div class="stats-header">
+                    <h2 class="headline-medium stats-title">Our Key Figures</h2>
+                    <p class="body-large stats-subtitle">
+                        Years of experience serving your real estate projects in Algeria.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <div class="stat-number">1 240+</div>
+                        <div class="stat-label label-medium">Available Properties</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <div class="stat-number">850+</div>
+                        <div class="stat-label label-medium">Sales Completed</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <div class="stat-number">3 200+</div>
+                        <div class="stat-label label-medium">Satisfied Clients</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="stat-number">12 ans</div>
+                        <div class="stat-label label-medium">Years of Experience</div>
+                    </div>
+
+                </div>
+
+                <div class="stats-cta">
+                    <a href="#" class="btn btn-fill label-medium">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>Explore Properties</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+    </article>  
+
+    </main>
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-brand">
+                    <a href="#">realEstate</a>
+                    <p class="body-medium footer-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio quaerat hic consectetur dignissimos alias provident.</p>
+                </div>
+             <nav class="footer-nav">
+                <p class="title-small footer-list-title" id="footer-label-quick">Quick link</p>
+                <ul class="footer-list">
+                    <li>
+                        <a href="" class="body-medium footer-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="" class="body-medium footer-link">Buy</a>
+                    </li>
+                    <li>
+                        <a href="" class="body-medium footer-link">Sell</a>
+                    </li>
+                    <li>
+                        <a href="" class="body-medium footer-link">Rent</a>
+                    </li>
+                </ul>
+            </nav>
+            <nav class="footer-nav">
+                <p class="title-small footer-list-title" id="footer-label-support">Support</p>
+                <ul class="footer-list">
+                    <li>
+                        <a href="" class="body-medium footer-link">About us</a>
+                    </li>
+                    <li>
+                        <a href="" class="body-medium footer-link">Contact us</a>
+                    </li>
+                    <li>
+                        <a href="" class="body-medium footer-link">Privacy Policy</a>
+                    </li>
+                    <li>
+                        <a href="" class="body-medium footer-link">Terms & conditions</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <nav class="footer-nav">
+                <p class="title-small footer-list-title" id="footer-label-contact">Get in touch</p>
+                <ul class="footer-list">
+                    <li>
+                        <a href="" class="body-medium footer-link">realEstate@gmail.com</a>
+                    </li>
+                    <li>
+                        <address href="" class="address body-medium">
+                            CampTravausider Oran
+                        </address>
+                    </li>
+                    <li>
+                        <ul class="social-list">
+
+                         <li><i class="fa-brands fa-facebook"></i></li>
+                         <li><i class="fa-brands fa-instagram"></i></li>
+                        </ul>
+                    </li>
+
+                </ul>
+            </nav>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+           <div class="container">
+
+            <p class="copyright body-medium">
+                Copyright 2023 codewithsadee
+            </p>
+           </div> 
+        </div>
+    </footer>
+</body>
+</html>

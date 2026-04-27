@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "name": "boutaleb ahmed zakaria",
+    "email": "boutalebahmedzakaria@gmail.com",
+    "password": "zaki123",
+    "role": "admin"
+  },
+  {
+    "id": "1777152132654",
+    "name": "Ait khodja islam",
+    "email": "ahmedzakariaboutaleb@gamil.com",
+    "password": "islam31",
+    "role": "user"
+  }
+]

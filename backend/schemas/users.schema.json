@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://realestate.local/schemas/users.schema.json",
+  "title": "Users File Schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": true,
+    "required": ["id", "name", "email", "password", "role"],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "name": { "type": "string", "minLength": 1 },
+      "email": { "type": "string", "format": "email", "minLength": 3 },
+      "password": { "type": "string", "minLength": 1 },
+      "role": { "type": "string", "enum": ["admin", "user"] }
+    }
+  }
+}

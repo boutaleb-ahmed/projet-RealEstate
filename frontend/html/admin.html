@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin — realEstate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="index.html" class="logo headline-large">realEstate</a>
+            <nav class="navbar" data-navbar>
+                <ul class="navbar-list">
+                    <li><a href="index.html" class="navbar-link label-medium">Home</a></li>
+                    <li><a href="index.html#about" class="navbar-link label-medium">About</a></li>
+                    <li id="nav-admin" style="display: none;"><a href="admin.html" class="navbar-link label-medium active">Administration</a></li>
+                </ul>
+                <div class="navbar-wrapper" id="nav-auth">
+                    <a href="login.html" class="btn-link label-medium">Logout</a>
+                </div>
+            </nav>
+            <button class="nav-toggle icon-btn" data-nav-toggle>
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-main">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb-bar">
+            <div class="container">
+                <a href="index.html" class="breadcrumb-link body-medium">
+                    <i class="fa-solid fa-house"></i> Home
+                </a>
+                <span class="breadcrumb-sep"><i class="fa-solid fa-chevron-right"></i></span>
+                <span class="body-medium breadcrumb-current">Administration</span>
+            </div>
+        </div>
+
+        <div class="container">
+
+            <!-- Table des biens -->
+            <div class="page-card">
+
+                <div class="table-topbar">
+                    <h2 class="page-card-title title-medium" style="margin:0; border:none; padding:0;">
+                        <i class="fa-solid fa-building"></i> Property Management
+                    </h2>
+                    <a href="add-property.html" class="btn-add">
+                        <i class="fa-solid fa-plus"></i> Add Property
+                    </a>
+                </div>
+
+                <table class="prop-table">
+                    <thead>
+                        <tr>
+                            <th>Photo</th>
+                            <th>Title</th>
+                            <th>City</th>
+                            <th>Type</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="properties-tbody">
+                        <!-- Filled dynamically by admin.js -->
+                        <tr>
+                            <td><img src="../images/1.0.jpg" alt="" class="td-img"></td>
+                            <td>Cova Home Realty</td>
+                            <td>Cheraga</td>
+                            <td>Apartment</td>
+                            <td>45 157 000 DZD</td>
+                            <td><span class="td-badge">New</span></td>
+                            <td>
+                                <div class="td-actions">
+                                    <a href="add-property.html?id=1" class="btn-edit">
+                                        <i class="fa-solid fa-pen"></i> Edit
+                                    </a>
+                                    <button class="btn-delete" onclick="deleteProperty('1')">
+                                        <i class="fa-solid fa-trash"></i> Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><img src="../images/2.0.jpg" alt="" class="td-img"></td>
+                            <td>Villa Point du Jour</td>
+                            <td>Oran</td>
+                            <td>Villa</td>
+                            <td>60 000 000 DZD</td>
+                            <td><span class="td-badge">New</span></td>
+                            <td>
+                                <div class="td-actions">
+                                    <a href="add-property.html?id=2" class="btn-edit">
+                                        <i class="fa-solid fa-pen"></i> Edit
+                                    </a>
+                                    <button class="btn-delete" onclick="deleteProperty('2')">
+                                        <i class="fa-solid fa-trash"></i> Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><img src="../images/3.0.jpg" alt="" class="td-img"></td>
+                            <td>Appartement Ain Benian</td>
+                            <td>Alger</td>
+                            <td>Apartment</td>
+                            <td>45 157 000 DZD</td>
+                            <td><span class="td-badge">Featured</span></td>
+                            <td>
+                                <div class="td-actions">
+                                    <a href="add-property.html?id=3" class="btn-edit">
+                                        <i class="fa-solid fa-pen"></i> Edit
+                                    </a>
+                                    <button class="btn-delete" onclick="deleteProperty('3')">
+                                        <i class="fa-solid fa-trash"></i> Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script src="../js/admin.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+</html>

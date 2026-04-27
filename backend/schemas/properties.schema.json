@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://realestate.local/schemas/properties.schema.json",
+  "title": "Properties File Schema",
+  "type": "array",
+  "items": {
+
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "title",
+      "price",
+      "propertyType",
+      "listing",
+      "city",
+      "rooms",
+      "bathrooms",
+      "area",
+      "availability",
+      "proximity",
+      "images"
+    ],
+
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "ownerId": { "type": "string", "minLength": 1 },
+      "title": { "type": "string", "minLength": 1 },
+      "price": { "type": "number", "exclusiveMinimum": 0 },
+      "propertyType": {
+        "type": "string",
+        "enum": ["apartment", "villa", "house"]
+      },
+
+      "listing": {
+        "type": "string",
+        "enum": ["buy", "rent", "sell"]
+      },
+
+      "city": { "type": "string", "minLength": 1 },
+      "address": { "type": "string" },
+      "rooms": { "type": "number", "exclusiveMinimum": 0 },
+      "bathrooms": { "type": "number", "exclusiveMinimum": 0 },
+      "area": { "type": "number", "exclusiveMinimum": 0 },
+
+      "availability": {
+        "type": "string",
+        "enum": ["immediate", "negotiable"]
+      },
+
+      "contact": { "type": "string", "pattern": "^\\+?[0-9\\s\\-()]{8,20}$" },
+      "description": { "type": "string" },
+
+      "proximity": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "mosque",
+          "primary",
+          "secondary",
+          "high",
+          "nursery",
+          "bus",
+          "metro"
+        ],
+        "properties": {
+          "mosque": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          },
+          "primary": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          },
+          "secondary": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          },
+          "high": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          },
+          "nursery": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          },
+          "bus": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          },
+          "metro": {
+            "type": "string",
+            "pattern": "^\\d+(?:[\\.,]\\d+)?\\s?(m|km)$"
+          }
+        }
+      },
+      
+      "images": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": ["main", "gal1", "gal2", "gal3", "gal4"],
+        "properties": {
+          "main": { "type": "string", "minLength": 1 },
+          "gal1": { "type": "string", "minLength": 1 },
+          "gal2": { "type": "string", "minLength": 1 },
+          "gal3": { "type": "string", "minLength": 1 },
+          "gal4": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

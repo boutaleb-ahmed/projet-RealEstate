@@ -1,0 +1,12 @@
+{
+  "json.schemas": [
+    {
+      "fileMatch": ["/backend/data/properties.json"],
+      "url": "./backend/schemas/properties.schema.json"
+    },
+    {
+      "fileMatch": ["/backend/data/users.json"],
+      "url": "./backend/schemas/users.schema.json"
+    }
+  ]
+}

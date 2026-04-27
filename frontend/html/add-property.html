@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Property — realEstate</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" data-header>
+        <div class="container">
+            <a href="index.html" class="logo headline-large">realEstate</a>
+            <nav class="navbar" data-navbar>
+                <ul class="navbar-list">
+                    <li><a href="index.html" class="navbar-link label-medium">Home</a></li>
+                    <li><a href="index.html#about" class="navbar-link label-medium">About</a></li>
+                    <li id="nav-admin" style="display: none;"><a href="admin.html" class="navbar-link label-medium active">Administration</a></li>
+                </ul>
+                <div class="navbar-wrapper" id="nav-auth">
+                    <a href="login.html" class="btn-link label-medium">Logout</a>
+                </div>
+            </nav>
+            <button class="nav-toggle icon-btn" data-nav-toggle>
+                <i class="fas fa-bars"></i>
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-main">
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb-bar">
+            <div class="container">
+                <a href="index.html" class="breadcrumb-link body-medium">
+                    <i class="fa-solid fa-house"></i> Home
+                </a>
+                <span class="breadcrumb-sep"><i class="fa-solid fa-chevron-right"></i></span>
+                <a href="admin.html" class="breadcrumb-link body-medium">Admin</a>
+                <span class="breadcrumb-sep"><i class="fa-solid fa-chevron-right"></i></span>
+                <span class="body-medium breadcrumb-current" id="page-label">Add Property</span>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="page-card">
+
+                <h2 class="page-card-title title-medium">
+                    <i class="fa-solid fa-plus-circle"></i>
+                    <span id="form-title">Add a Property</span>
+                </h2>
+
+                <form class="form-grid" id="property-form">
+
+                    <!-- Ligne 1 : Titre + Prix -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="title">
+                                <i class="fa-solid fa-heading"></i> Title
+                            </label>
+                            <input type="text" id="title" name="title"
+                                   placeholder="Ex: Villa Cheraga"
+                                   class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="price">
+                                <i class="fa-solid fa-money-bill"></i> Price (DZD)
+                            </label>
+                            <input type="number" id="price" name="price"
+                                   placeholder="Ex: 45000000"
+                                   class="form-input" min="0" required>
+                        </div>
+                    </div>
+
+                    <!-- Ligne 2 : Type de Bien + Affaire -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="propertyType">
+                                <i class="fa-solid fa-building"></i> Property Type
+                            </label>
+                            <select id="propertyType" name="propertyType" class="form-input">
+                                <option value="apartment">Apartment</option>
+                                <option value="villa">Villa</option>
+                                <option value="house">House</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="listing">
+                                <i class="fa-solid fa-tag"></i> Affaire
+                            </label>
+                            <select id="listing" name="listing" class="form-input">
+                                <option value="buy">Buy</option>
+                                <option value="rent">Rent</option>
+                                <option value="sell">Sell</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Ligne 3 : Ville + Adresse -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">
+                                <i class="fa-solid fa-city"></i> City / Location
+                            </label>
+                            <input type="text" id="city" name="city"
+                                   placeholder="Ex: Cheraga"
+                                   class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">
+                                <i class="fa-solid fa-location-dot"></i> Address
+                            </label>
+                            <input type="text" id="address" name="address"
+                                   placeholder="Ex: Cheraga, Alger"
+                                   class="form-input">
+                        </div>
+                    </div>
+
+                    <!-- Ligne 4 : Availability + Contact -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="availability">
+                                <i class="fa-solid fa-calendar-check"></i> Availability
+                            </label>
+                            <select id="availability" name="availability" class="form-input">
+                                <option value="immediate">Available immediately</option>
+                                <option value="negotiable">Negotiable</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact">
+                                <i class="fa-solid fa-phone"></i> Contact
+                            </label>
+                            <input type="tel" id="contact" name="contact"
+                                   placeholder="Ex: +213 555 123 456"
+                                   pattern="^\+?[0-9\s\-()]{8,20}$"
+                                   title="Use a valid phone number (8-20 characters)"
+                                   class="form-input">
+                        </div>
+                    </div>
+
+                    <!-- Ligne 5 : Pièces + Salles de bain -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rooms">
+                                <i class="fa-solid fa-door-open"></i> Rooms
+                            </label>
+                            <input type="number" id="rooms" name="rooms"
+                                   placeholder="Ex: 5"
+                                   class="form-input" min="1" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="bathrooms">
+                                <i class="fa-solid fa-bath"></i> Bathrooms
+                            </label>
+                            <input type="number" id="bathrooms" name="bathrooms"
+                                   placeholder="Ex: 2"
+                                   class="form-input" min="1" required>
+                        </div>
+                    </div>
+
+                    <!-- Ligne 6 : Superficie -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="area">
+                                <i class="fa-solid fa-ruler-combined"></i> Total Area (m²)
+                            </label>
+                            <input type="number" id="area" name="area"
+                                   placeholder="Ex: 120"
+                                   class="form-input" min="10" required>
+                        </div>
+                        <div></div>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="form-group">
+                        <label for="description">
+                            <i class="fa-solid fa-align-left"></i> Description
+                        </label>
+                        <textarea id="description" name="description"
+                                  placeholder="Describe the property in detail..."
+                                  class="form-input" rows="4"></textarea>
+                    </div>
+
+                    <!-- Proximity Distances -->
+                    <div class="form-group">
+                        <label style="margin-top: 10px; border-bottom: 1px solid #dadfe5; padding-bottom: 5px;">
+                            <i class="fa-solid fa-location-pin"></i> Proximity Distances
+                        </label>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prox_mosque">Mosque</label>
+                            <input type="text" id="prox_mosque" name="prox_mosque" placeholder="Ex: 1.4 km" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="prox_primary">Primary School</label>
+                            <input type="text" id="prox_primary" name="prox_primary" placeholder="Ex: 450 m" class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prox_secondary">Secondary School</label>
+                            <input type="text" id="prox_secondary" name="prox_secondary" placeholder="Ex: 900 m" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="prox_high">High School</label>
+                            <input type="text" id="prox_high" name="prox_high" placeholder="Ex: 1.2 km" class="form-input">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prox_nursery">Nursery</label>
+                            <input type="text" id="prox_nursery" name="prox_nursery" placeholder="Ex: 110 m" class="form-input">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prox_bus">Bus Stop</label>
+                            <input type="text" id="prox_bus" name="prox_bus" placeholder="Ex: 600 m" class="form-input">
+                        </div>
+
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="prox_metro">Metro Station</label>
+                            <input type="text" id="prox_metro" name="prox_metro" placeholder="Ex: 15 km" class="form-input">
+                        </div>
+                        <div></div> 
+                    </div>
+
+                    <!-- Images -->
+                    <div class="form-group">
+                        <label style="margin-top: 10px; border-bottom: 1px solid #dadfe5; padding-bottom: 5px;">
+                            <i class="fa-solid fa-images"></i> Images (1 Main + 4 Gallery)
+                        </label>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="img_main">Main Photo (.0.jpg)</label>
+                            <input type="file" id="img_main" name="img_main" accept="image/jpeg, image/png" class="form-input" style="padding: 10px;">
+                        </div>
+                        <div class="form-group">
+                            <label for="img_gal1">Gallery Photo 1 (.1.jpg)</label>
+                            <input type="file" id="img_gal1" name="img_gal1" accept="image/jpeg, image/png" class="form-input" style="padding: 10px;">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="img_gal2">Gallery Photo 2 (.2.jpg)</label>
+                            <input type="file" id="img_gal2" name="img_gal2" accept="image/jpeg, image/png" class="form-input" style="padding: 10px;">
+                        </div>
+                        <div class="form-group">
+                            <label for="img_gal3">Gallery Photo 3 (.3.jpg)</label>
+                            <input type="file" id="img_gal3" name="img_gal3" accept="image/jpeg, image/png" class="form-input" style="padding: 10px;">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="img_gal4">Gallery Photo 4 (.4.jpg)</label>
+                            <input type="file" id="img_gal4" name="img_gal4" accept="image/jpeg, image/png" class="form-input" style="padding: 10px;">
+                        </div>
+                        <div></div>
+                    </div>
+                    <!-- Boutons -->
+                    <div class="form-actions">
+                        <a href="admin.html" class="btn-cancel">
+                            <i class="fa-solid fa-xmark"></i> Cancel
+                        </a>
+                        <button type="submit" class="btn-save">
+                            <i class="fa-solid fa-floppy-disk"></i> Save
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+
+    </main>
+
+    <script src="../js/add-property.js"></script>
+    <script src="../js/auth.js"></script>
+</body>
+</html>
